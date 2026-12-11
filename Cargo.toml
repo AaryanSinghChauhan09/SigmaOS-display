@@ -1,11 +1,14 @@
 [package]
-name="sigmaos-display"
-version="0.1.0"
-edition="2021"
-license="GPL-3.0-or-later"
-description="SigmaOS: SigmaOS-display"
+name    = "sigmaos-display"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Wayland compositor for SigmaOS"
+
 [[bin]]
-name="sigmaos-display"
-path="src/main.rs"
+name = "sigmaos-display"
+path = "src/main.rs"
+
 [dependencies]
-serde={version="1.0",features=["derive"]}
+serde = { version = "1.0", features = ["derive"] }
+toml  = "0.8"
