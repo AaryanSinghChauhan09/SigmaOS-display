@@ -1,0 +1,4 @@
+[component]
+name="SigmaOS-display"
+tier=1
+language="rust"
