@@ -1,6 +1,6 @@
 ---
 name: sigmaos-display-maintenance
-description: Maintain SigmaOS-display (system): Maintain SigmaOS-display implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-display (system): Maintain SigmaOS-display implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-display Maintenance & Parity Skill
