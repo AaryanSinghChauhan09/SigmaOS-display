@@ -1,4 +1,5 @@
 [component]
 name="SigmaOS-display"
+description = "Wayland compositor for SigmaOS"
 tier=1
 language="rust"
