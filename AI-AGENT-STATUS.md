@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 1 source file(s), ~568 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 
