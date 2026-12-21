@@ -25,12 +25,12 @@ Use this skill whenever modifying `SigmaOS-display` code, tests, manifests, or d
 
 ## 2. Current Status
 
-- **Working State:** Implemented — see STATUS.md
-- **Maturity:** See STATUS.md
+- **Working State:** Alpha — partial implementation, not yet feature-complete
+- **Maturity:** Alpha
 - **Test Evidence:** 21 cargo #[test] cases; see STATUS.md for verification evidence
 - **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
 - **CI Workflows:** see .github/workflows/
-- **Git State:** `main` @ bea87e0; uncommitted changes present
+- **Git State:** `main` @ 0d1cae8
 
 ## 3. Rules & Guidelines
 
