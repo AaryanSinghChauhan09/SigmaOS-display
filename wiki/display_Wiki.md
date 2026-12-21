@@ -1,6 +1,6 @@
 # SigmaOS-display Component Wiki
 
-SigmaOS SigmaOS-display component
+Wayland compositor for SigmaOS
 
 ## Overview
 
