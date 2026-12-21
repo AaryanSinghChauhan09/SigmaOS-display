@@ -3,7 +3,7 @@
 ## Component
 
 - **Name:** SigmaOS-display
-- **Description:** 
+- **Description:** Wayland compositor for SigmaOS
 - **Manifest:** `COMPONENT.toml`
 - **Agent rules:** `AGENTS.md`
 
