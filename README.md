@@ -5,6 +5,18 @@
 - **Implementation:** Rust crate — 1 source file(s), ~568 non-empty LOC
 - **Tests:** none detected
 
+## CLI
+
+```
+sigmaos-display — Wayland compositor
+
+Usage:
+  sigmaos-display [--backend drm|wayland] [--socket PATH]
+  sigmaos-display list-outputs
+  sigmaos-display add-output <name> <WxH@Hz>
+  sigmaos-display status
+```
+
 ## Build & Test
 
 ```sh
