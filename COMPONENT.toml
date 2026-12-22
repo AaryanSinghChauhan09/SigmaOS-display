@@ -4,6 +4,10 @@ description = "Wayland compositor for SigmaOS"
 tier=1
 language="rust"
 
+[contract]
+provides = ["sigmaos-display"]
+depends_on = []
+
 [maturity]
 status = "Alpha"
 test_evidence = "cargo test"

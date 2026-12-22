@@ -6,7 +6,7 @@ Wayland compositor for SigmaOS
 
 SigmaOS-display is a SigmaOS component. **Language:** rust · **Tier:** 1
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-display`
 
 **Depends on:** (none)
 
