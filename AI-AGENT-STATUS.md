@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-display
 - **Description:** Wayland compositor for SigmaOS
 - **Implementation:** Rust — 1 source file(s), ~568 LOC + 1 shell script(s), ~4 LOC
-- **Language:** rust · **Maturity:** unknown
+- **Language:** rust · **Maturity:** Alpha
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: replace placeholder wiki description with real component description (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -25,8 +25,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `unknown`
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- **Declared maturity:** `Alpha`
+- **Test evidence:** cargo test
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
