@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 1 source file(s), ~568 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Alpha
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: replace placeholder wiki description with real component description (2026-12-21)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** docs: add Build & Test section to AGENTS.md (2026-12-23)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
