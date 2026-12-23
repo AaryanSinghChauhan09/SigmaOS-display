@@ -3,7 +3,7 @@
 - **Description:** Wayland compositor for SigmaOS
 - **Language:** rust · **Maturity:** Alpha
 - **Implementation:** Rust crate — 1 source file(s), ~568 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-display`
 
 ## CLI
