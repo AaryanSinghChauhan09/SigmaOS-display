@@ -1,6 +1,7 @@
 [component]
 name="SigmaOS-display"
 description = "Wayland compositor for SigmaOS"
+license = "GPL-3.0-or-later"
 tier=1
 language="rust"
 
