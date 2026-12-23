@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 1 source file(s), ~568 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Alpha
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: regenerate README from component state (2026-12-23)
+- **Last commit:** chore: declare GPL-3.0-or-later license in manifest (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
