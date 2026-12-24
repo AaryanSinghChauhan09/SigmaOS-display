@@ -10,5 +10,5 @@ provides = ["sigmaos-display"]
 depends_on = []
 
 [maturity]
-status = "Alpha"
-test_evidence = "cargo test"
+status = "Beta"
+test_evidence = "cargo test: 21 tests; CI green (run 51399840865); clippy/fmt clean"
