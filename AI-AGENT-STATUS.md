@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-display
 - **Description:** Wayland compositor for SigmaOS
 - **Implementation:** Rust — 1 source file(s), ~568 LOC + 1 shell script(s), ~4 LOC
-- **Language:** rust · **Maturity:** Alpha
+- **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore: declare GPL-3.0-or-later license in manifest (2026-12-23)
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
 - **Working tree:** clean
 
 ## Connection status
@@ -25,8 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Alpha`
-- **Test evidence:** cargo test
+- **Declared maturity:** `Beta`
+- **Test evidence:** cargo test: 21 tests; CI green (run 51399840865); clippy/fmt clean
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
