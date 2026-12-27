@@ -1,7 +1,7 @@
 # SigmaOS-display
 
 - **Description:** Wayland compositor for SigmaOS
-- **Language:** rust · **Maturity:** Alpha
+- **Language:** rust · **Maturity:** Beta
 - **Implementation:** Rust crate — 1 source file(s), ~568 non-empty LOC
 - **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-display`
@@ -20,7 +20,7 @@ Usage:
 
 ## Test evidence
 
-cargo test
+cargo test: 21 tests; CI green (run 51399840865); clippy/fmt clean
 
 ## Quick start
 
