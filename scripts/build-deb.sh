@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Wayland compositor for SigmaOS
- Wayland compositor for SigmaOS
+ SigmaOS component: Wayland compositor for SigmaOS
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
