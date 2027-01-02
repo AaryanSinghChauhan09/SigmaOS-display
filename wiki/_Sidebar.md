@@ -1,6 +1,7 @@
 ## SigmaOS-display
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-display — Development Plan
 - [display_Wiki](display_Wiki.md) — SigmaOS-display Component Wiki
 
 ## Fleet
